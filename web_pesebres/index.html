@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Pesebre</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE CARGA -->
+    <div id="loading-screen">
+        <img src="img/logo.png" alt="logo" id="loading-logo">
+        <p>Cargando...</p>
+    </div>
+
+    <div class="container">
+
+        <!-- Pantalla inicial -->
+        <div id="screen-start" class="fade-in">
+            <h1>🎄 Juego del Pesebre 🎄</h1>
+            <p>Encuentra las figuras escondidas usando tu móvil.</p>
+            <button class="btn" onclick="startGame()">Comenzar</button>
+        </div>
+
+        <!-- Pantalla de juego -->
+        <div id="screen-game" class="hidden fade-in">
+            <h2>Figuras a encontrar</h2>
+
+            <!-- Barra de progreso -->
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div id="figure-list"></div>
+
+            <button class="btn" onclick="finishGame()">Finalizar recorrido</button>
+        </div>
+
+        <!-- Pantalla final -->
+        <div id="screen-end" class="hidden fade-in">
+            <h2>🎉 ¡Recorrido completado! 🎉</h2>
+            <p id="score"></p>
+            <button class="btn" onclick="restart()">Volver a empezar</button>
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>
